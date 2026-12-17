@@ -1,0 +1,6 @@
+{
+  "name": "FPT Đi Chùa 3D — Hành Hương & Chỉ Số Công Nợ VTU",
+  "description": "Ứng dụng game đi chùa 3D tương tác (Three.js) cho FPT Telecom Vũng Tàu, đồng bộ trực tiếp Google Sheet Công nợ để xếp vị trí, hào quang, cấp bậc tu tập và thẻ chỉ số từng DVKH.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
